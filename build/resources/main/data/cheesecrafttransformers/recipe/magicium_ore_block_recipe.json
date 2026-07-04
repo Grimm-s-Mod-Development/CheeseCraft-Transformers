@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "cheesecrafttransformers:magicium"
+  },
+  "result": {
+    "id": "cheesecrafttransformers:magicium_block",
+    "count": 1
+  }
+}

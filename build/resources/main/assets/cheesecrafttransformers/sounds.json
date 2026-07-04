@@ -1,0 +1,20 @@
+{
+  "sixseven": {
+    "subtitle": "subtitles.sixseven",
+    "sounds": [
+      {
+        "name": "cheesecrafttransformers:six-seven-explained-like-jjk",
+        "stream": true
+      }
+    ]
+  },
+  "wherugoigo": {
+    "subtitle": "subtitles.wherugoigo",
+    "sounds": [
+      {
+        "name": "cheesecrafttransformers:where-you-go-i-go-jjk",
+        "stream": false
+      }
+    ]
+  }
+}

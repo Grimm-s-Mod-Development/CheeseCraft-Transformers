@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "cheesecrafttransformers:bio_steel_block",
+    "cheesecrafttransformers:magicium_block",
+    "cheesecrafttransformers:transformium_block"
+  ]
+}

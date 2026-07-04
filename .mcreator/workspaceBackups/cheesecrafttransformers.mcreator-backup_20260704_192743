@@ -1,0 +1,1460 @@
+{
+  "mod_elements": [
+    {
+      "name": "CheeseCraftTransformers",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cheese_craft_transformers",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Creative Tabs"
+    },
+    {
+      "name": "Cthulueye",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cthulueye",
+      "metadata": {
+        "files": [
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/CthulueyeItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/cthulueye.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/cthulueye.json"
+        ]
+      },
+      "path": "~/Entities/Other/Cthulu"
+    },
+    {
+      "name": "TransformiumDust",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_dust",
+      "metadata": {
+        "files": [
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/TransformiumDustItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/transformium_dust.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/transformium_dust.json"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "TransformiumBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/loot_table/blocks/transformium_block.json",
+          "src/main/resources/assets/cheesecrafttransformers/blockstates/transformium_block.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/block/transformium_block.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/transformium_block.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/transformium_block.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/block/TransformiumBlockBlock.java"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "TransformiumOreBlockRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_ore_block_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/transformium_ore_block_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/recipe/transformium_ore_block_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "TransformiumBlockOreRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_block_ore_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/transformium_block_ore_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/recipe/transformium_block_ore_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "TransformiumPickaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_pickaxe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/items/transformium_pickaxe.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/TransformiumPickaxeItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/transformium_pickaxe.json"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "TransformiumAxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_axe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/models/item/transformium_axe.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/TransformiumAxeItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/items/transformium_axe.json"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "TransformiumSword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_sword",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/models/item/transformium_sword.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/transformium_sword.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/TransformiumSwordItem.java"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "TransformiumShovel",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_shovel",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/models/item/transformium_shovel.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/TransformiumShovelItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/items/transformium_shovel.json"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "TransformiumHoe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_hoe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/models/item/transformium_hoe.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/TransformiumHoeItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/items/transformium_hoe.json"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "TransformiumPickaxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_pickaxe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/transformium_pickaxe_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/transformium_pickaxe_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "TransformiumAxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_axe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/transformium_axe_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/transformium_axe_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "TransformiumSwordRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_sword_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/transformium_sword_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/recipe/transformium_sword_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "TransformiumShovelRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_shovel_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/transformium_shovel_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/transformium_shovel_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "TransformiumHoeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_hoe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/transformium_hoe_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/transformium_hoe_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "TransformiumArmor",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_armor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/items/transformium_armor_helmet.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/transformium_armor_chestplate.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/transformium_armor_boots.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/client/renderer/item/TransformiumArmorArmor.java",
+          "src/main/resources/assets/cheesecrafttransformers/items/transformium_armor_chestplate.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/TransformiumArmorItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/transformium_armor_leggings.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/transformium_armor_boots.json",
+          "src/main/resources/assets/cheesecrafttransformers/equipment/transformium_armor.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/transformium_armor_leggings.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/transformium_armor_helmet.json"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "TransformiumArmorHelmetRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_armor_helmet_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/transformium_armor_helmet_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/transformium_armor_helmet_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "TransformiumArmorChestplateRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_armor_chestplate_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/transformium_armor_chestplate_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/transformium_armor_chestplate_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "TransformiumArmorLeggingsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_armor_leggings_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/transformium_armor_leggings_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/recipe/transformium_armor_leggings_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "TransformiumArmorBootsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformium_armor_boots_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/transformium_armor_boots_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/recipe/transformium_armor_boots_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Transformium"
+    },
+    {
+      "name": "Bio_SteelIngot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_ingot",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/models/item/bio_steel_ingot.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/Bio_SteelIngotItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/items/bio_steel_ingot.json"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "Bio_SteelBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/models/item/bio_steel_block.json",
+          "src/main/resources/data/cheesecrafttransformers/loot_table/blocks/bio_steel_block.json",
+          "src/main/resources/assets/cheesecrafttransformers/blockstates/bio_steel_block.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/block/Bio_SteelBlockBlock.java",
+          "src/main/resources/assets/cheesecrafttransformers/models/block/bio_steel_block.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/bio_steel_block.json"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "Bio_SteelOreBlockRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_ore_block_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/bio_steel_ore_block_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/bio_steel_ore_block_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "Bio_SteelBlockOreRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_block_ore_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/bio_steel_block_ore_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/recipe/bio_steel_block_ore_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "Bio_SteelPickaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_pickaxe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/models/item/bio_steel_pickaxe.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/bio_steel_pickaxe.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/Bio_SteelPickaxeItem.java"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "Bio_SteelAxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_axe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/models/item/bio_steel_axe.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/bio_steel_axe.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/Bio_SteelAxeItem.java"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "Bio_SteelSword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_sword",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/items/bio_steel_sword.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/bio_steel_sword.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/Bio_SteelSwordItem.java"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "Bio_SteelShovel",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_shovel",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/models/item/bio_steel_shovel.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/Bio_SteelShovelItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/items/bio_steel_shovel.json"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "Bio_SteelHoe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_hoe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/models/item/bio_steel_hoe.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/Bio_SteelHoeItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/items/bio_steel_hoe.json"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "Bio_SteelPickaxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_pickaxe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/bio_steel_pickaxe_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/recipe/bio_steel_pickaxe_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "Bio_SteelAxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_axe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/bio_steel_axe_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/recipe/bio_steel_axe_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "Bio_SteelSwordRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_sword_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/bio_steel_sword_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/bio_steel_sword_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "Bio_SteelShovelRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_shovel_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/bio_steel_shovel_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/recipe/bio_steel_shovel_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "Bio_SteelHoeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_hoe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/bio_steel_hoe_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/bio_steel_hoe_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "Bio_SteelArmor",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_armor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/models/item/bio_steel_armor_chestplate.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/bio_steel_armor_helmet.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/bio_steel_armor_helmet.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/bio_steel_armor_boots.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/client/renderer/item/Bio_SteelArmorArmor.java",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/Bio_SteelArmorItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/bio_steel_armor_leggings.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/bio_steel_armor_leggings.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/bio_steel_armor_boots.json",
+          "src/main/resources/assets/cheesecrafttransformers/equipment/bio_steel_armor.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/bio_steel_armor_chestplate.json"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "Bio_SteelArmorHelmetRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_armor_helmet_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/bio_steel_armor_helmet_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/bio_steel_armor_helmet_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "Bio_SteelArmorChestplateRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_armor_chestplate_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/bio_steel_armor_chestplate_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/bio_steel_armor_chestplate_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "Bio_SteelArmorLeggingsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_armor_leggings_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/bio_steel_armor_leggings_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/bio_steel_armor_leggings_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "Bio_SteelArmorBootsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bio_steel_armor_boots_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/bio_steel_armor_boots_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/bio_steel_armor_boots_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Bio-Steel"
+    },
+    {
+      "name": "PlayerTickEvent",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "player_tick_event",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/procedures/PlayerTickEventProcedure.java"
+        ]
+      },
+      "path": "~/Events"
+    },
+    {
+      "name": "Cucumbr",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cucumbr",
+      "metadata": {
+        "files": [
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/CucumbrItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/items/cucumbr.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/cucumbr.json"
+        ]
+      },
+      "path": "~/Items/Normal"
+    },
+    {
+      "name": "Cucumber",
+      "type": "plant",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cucumber",
+      "metadata": {
+        "files": [
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/block/CucumberBlock.java",
+          "src/main/resources/assets/cheesecrafttransformers/blockstates/cucumber.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/cucumber.json",
+          "src/main/resources/data/cheesecrafttransformers/worldgen/configured_feature/cucumber.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/block/cucumber.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/cucumber.json",
+          "src/main/resources/data/cheesecrafttransformers/worldgen/placed_feature/cucumber.json",
+          "src/main/resources/data/cheesecrafttransformers/loot_table/blocks/cucumber.json",
+          "src/main/resources/data/cheesecrafttransformers/neoforge/biome_modifier/cucumber_biome_modifier.json"
+        ]
+      },
+      "path": "~/Items/Normal"
+    },
+    {
+      "name": "Cucumberlandscucumbers",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cucumberlandscucumbers",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/items/cucumberlandscucumbers_spawn_egg.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/cucumberlandscucumbers_spawn_egg.json",
+          "src/main/resources/data/cheesecrafttransformers/neoforge/biome_modifier/cucumberlandscucumbers_biome_modifier.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/entity/CucumberlandscucumbersEntity.java",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/client/renderer/CucumberlandscucumbersRenderer.java"
+        ]
+      },
+      "path": "~/Entities/Other/Cucumberlandscucumbers"
+    },
+    {
+      "name": "CucumberlandOverworldBase",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cucumberland_overworld_base",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/worldgen/biome/cucumberland_overworld_base.json",
+          "src/main/resources/data/cheesecrafttransformers/worldgen/configured_feature/cucumberland_overworld_base_tree.json",
+          "src/main/resources/data/cheesecrafttransformers/worldgen/placed_feature/cucumberland_overworld_base_tree.json"
+        ]
+      },
+      "path": "~/Entities/Other/Cucumberlandscucumbers"
+    },
+    {
+      "name": "Bigcucumberboi",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bigcucumberboi",
+      "metadata": {
+        "files": [
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/entity/BigcucumberboiEntity.java",
+          "src/main/resources/assets/cheesecrafttransformers/items/bigcucumberboi_spawn_egg.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/client/renderer/BigcucumberboiRenderer.java",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/bigcucumberboi_spawn_egg.json",
+          "src/main/resources/data/cheesecrafttransformers/neoforge/biome_modifier/bigcucumberboi_biome_modifier.json"
+        ]
+      },
+      "path": "~/Entities/Other/Cucumberlandscucumbers"
+    },
+    {
+      "name": "Bumblebee",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bumblebee",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/neoforge/biome_modifier/bumblebee_biome_modifier.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/entity/BumblebeeEntity.java",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/bumblebee_spawn_egg.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/bumblebee_spawn_egg.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/client/renderer/BumblebeeRenderer.java"
+        ]
+      },
+      "path": "~/Entities/Transformers"
+    },
+    {
+      "name": "Cthulu",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cthulu",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/models/item/cthulu_spawn_egg.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/entity/CthuluEntity.java",
+          "src/main/resources/assets/cheesecrafttransformers/items/cthulu_spawn_egg.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/client/renderer/CthuluRenderer.java"
+        ]
+      },
+      "path": "~/Entities/Other/Cthulu"
+    },
+    {
+      "name": "KeyOfTheSeas",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "key_of_the_seas",
+      "metadata": {
+        "files": [
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/KeyOfTheSeasItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/items/key_of_the_seas.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/key_of_the_seas.json"
+        ]
+      },
+      "path": "~/Items/Normal"
+    },
+    {
+      "name": "KeyOfTheSeasRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "key_of_the_seas_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/procedures/KeyOfTheSeasRightclickedProcedure.java"
+        ]
+      },
+      "path": "~/Events"
+    },
+    {
+      "name": "Keyoftheseascraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "keyoftheseascraft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/keyoftheseascraft.json"
+        ]
+      },
+      "path": "~/recipes"
+    },
+    {
+      "name": "Biosteelrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "biosteelrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/biosteelrecipe.json"
+        ]
+      },
+      "path": "~/recipes"
+    },
+    {
+      "name": "Magicium",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/models/item/magicium.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/MagiciumItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/items/magicium.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "MagiciumBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/models/block/magicium_block.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/block/MagiciumBlockBlock.java",
+          "src/main/resources/data/cheesecrafttransformers/loot_table/blocks/magicium_block.json",
+          "src/main/resources/assets/cheesecrafttransformers/blockstates/magicium_block.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/magicium_block.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/magicium_block.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "MagiciumOreBlockRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium_ore_block_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/magicium_ore_block_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/recipe/magicium_ore_block_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "MagiciumBlockOreRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium_block_ore_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/magicium_block_ore_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/magicium_block_ore_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "MagiciumPickaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium_pickaxe",
+      "metadata": {
+        "files": [
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/MagiciumPickaxeItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/items/magicium_pickaxe.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/magicium_pickaxe.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "MagiciumAxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium_axe",
+      "metadata": {
+        "files": [
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/MagiciumAxeItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/items/magicium_axe.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/magicium_axe.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "MagiciumSword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium_sword",
+      "metadata": {
+        "files": [
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/MagiciumSwordItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/magicium_sword.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/magicium_sword.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "MagiciumShovel",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium_shovel",
+      "metadata": {
+        "files": [
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/MagiciumShovelItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/items/magicium_shovel.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/magicium_shovel.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "MagiciumHoe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium_hoe",
+      "metadata": {
+        "files": [
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/MagiciumHoeItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/items/magicium_hoe.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/magicium_hoe.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "MagiciumPickaxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium_pickaxe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/magicium_pickaxe_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/magicium_pickaxe_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "MagiciumAxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium_axe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/magicium_axe_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/recipe/magicium_axe_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "MagiciumSwordRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium_sword_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/magicium_sword_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/recipe/magicium_sword_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "MagiciumShovelRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium_shovel_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/magicium_shovel_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/magicium_shovel_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "MagiciumHoeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium_hoe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/magicium_hoe_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/recipe/magicium_hoe_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "MagiciumArmor",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium_armor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/items/magicium_armor_chestplate.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/magicium_armor_boots.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/magicium_armor_boots.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/magicium_armor_helmet.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/client/renderer/item/MagiciumArmorArmor.java",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/MagiciumArmorItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/equipment/magicium_armor.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/magicium_armor_helmet.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/magicium_armor_leggings.json",
+          "src/main/resources/assets/cheesecrafttransformers/items/magicium_armor_leggings.json",
+          "src/main/resources/assets/cheesecrafttransformers/models/item/magicium_armor_chestplate.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "MagiciumArmorHelmetRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium_armor_helmet_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/magicium_armor_helmet_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/recipe/magicium_armor_helmet_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "MagiciumArmorChestplateRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium_armor_chestplate_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/magicium_armor_chestplate_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/recipe/magicium_armor_chestplate_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "MagiciumArmorLeggingsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium_armor_leggings_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/magicium_armor_leggings_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/recipe/magicium_armor_leggings_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "MagiciumArmorBootsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magicium_armor_boots_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/magicium_armor_boots_recipe.json",
+          "src/main/resources/data/cheesecrafttransformers/advancement/recipes/magicium_armor_boots_recipe.json"
+        ]
+      },
+      "path": "~/Materials/Magicium"
+    },
+    {
+      "name": "Magiciumrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magiciumrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/magiciumrecipe.json"
+        ]
+      },
+      "path": "~/recipes"
+    },
+    {
+      "name": "HeartOfMagic",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "heart_of_magic",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheesecrafttransformers/models/item/heart_of_magic.json",
+          "src/main/java/org/gsdistance/obx/cheesecrafttransformers/item/HeartOfMagicItem.java",
+          "src/main/resources/assets/cheesecrafttransformers/items/heart_of_magic.json"
+        ]
+      },
+      "path": "~/Items/Normal"
+    },
+    {
+      "name": "Heartofmagicrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "heartofmagicrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/heartofmagicrecipe.json"
+        ]
+      },
+      "path": "~/recipes"
+    },
+    {
+      "name": "Transformiumdustrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transformiumdustrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/cheesecrafttransformers/recipe/transformiumdustrecipe.json"
+        ]
+      },
+      "path": "~/recipes"
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "trfboot",
+      "type": "logic",
+      "scope": "player_lifetime",
+      "value": "false"
+    }
+  ],
+  "sound_elements": [
+    {
+      "name": "sixseven",
+      "files": [
+        "six-seven-explained-like-jjk"
+      ],
+      "category": "music",
+      "subtitle": "a"
+    },
+    {
+      "name": "wherugoigo",
+      "files": [
+        "where-you-go-i-go-jjk"
+      ],
+      "category": "hostile",
+      "subtitle": "b"
+    }
+  ],
+  "tag_elements": {
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:MagiciumBlock",
+      "~CUSTOM:Bio_SteelBlock",
+      "~CUSTOM:TransformiumBlock"
+    ],
+    "BLOCKS:minecraft:needs_diamond_tool": [
+      "~CUSTOM:MagiciumBlock",
+      "~CUSTOM:Bio_SteelBlock",
+      "~CUSTOM:TransformiumBlock"
+    ],
+    "ITEMS:minecraft:pickaxes": [
+      "~CUSTOM:MagiciumPickaxe",
+      "~CUSTOM:Bio_SteelPickaxe",
+      "~CUSTOM:TransformiumPickaxe"
+    ],
+    "ITEMS:cheesecrafttransformers:transformium_pickaxe_repair_items": [
+      "~CUSTOM:TransformiumDust"
+    ],
+    "ITEMS:minecraft:axes": [
+      "~CUSTOM:MagiciumAxe",
+      "~CUSTOM:Bio_SteelAxe",
+      "~CUSTOM:TransformiumAxe"
+    ],
+    "ITEMS:cheesecrafttransformers:transformium_axe_repair_items": [
+      "~CUSTOM:TransformiumDust"
+    ],
+    "ITEMS:minecraft:swords": [
+      "~CUSTOM:MagiciumSword",
+      "~CUSTOM:Bio_SteelSword",
+      "~CUSTOM:TransformiumSword"
+    ],
+    "ITEMS:cheesecrafttransformers:transformium_sword_repair_items": [
+      "~CUSTOM:TransformiumDust"
+    ],
+    "ITEMS:minecraft:shovels": [
+      "~CUSTOM:MagiciumShovel",
+      "~CUSTOM:Bio_SteelShovel",
+      "~CUSTOM:TransformiumShovel"
+    ],
+    "ITEMS:cheesecrafttransformers:transformium_shovel_repair_items": [
+      "~CUSTOM:TransformiumDust"
+    ],
+    "ITEMS:minecraft:hoes": [
+      "~CUSTOM:MagiciumHoe",
+      "~CUSTOM:Bio_SteelHoe",
+      "~CUSTOM:TransformiumHoe"
+    ],
+    "ITEMS:cheesecrafttransformers:transformium_hoe_repair_items": [
+      "~CUSTOM:TransformiumDust"
+    ],
+    "ITEMS:minecraft:head_armor": [
+      "~CUSTOM:MagiciumArmor.helmet",
+      "~CUSTOM:Bio_SteelArmor.helmet",
+      "~CUSTOM:TransformiumArmor.helmet"
+    ],
+    "ITEMS:minecraft:chest_armor": [
+      "~CUSTOM:MagiciumArmor.body",
+      "~CUSTOM:Bio_SteelArmor.body",
+      "~CUSTOM:TransformiumArmor.body"
+    ],
+    "ITEMS:minecraft:leg_armor": [
+      "~CUSTOM:MagiciumArmor.legs",
+      "~CUSTOM:Bio_SteelArmor.legs",
+      "~CUSTOM:TransformiumArmor.legs"
+    ],
+    "ITEMS:minecraft:foot_armor": [
+      "~CUSTOM:MagiciumArmor.boots",
+      "~CUSTOM:Bio_SteelArmor.boots",
+      "~CUSTOM:TransformiumArmor.boots"
+    ],
+    "ITEMS:cheesecrafttransformers:transformium_armor_repair_items": [
+      "~CUSTOM:TransformiumDust"
+    ],
+    "ITEMS:cheesecrafttransformers:bio_steel_pickaxe_repair_items": [
+      "~CUSTOM:Bio_SteelIngot"
+    ],
+    "ITEMS:cheesecrafttransformers:bio_steel_axe_repair_items": [
+      "~CUSTOM:Bio_SteelIngot"
+    ],
+    "ITEMS:cheesecrafttransformers:bio_steel_sword_repair_items": [
+      "~CUSTOM:Bio_SteelIngot"
+    ],
+    "ITEMS:cheesecrafttransformers:bio_steel_shovel_repair_items": [
+      "~CUSTOM:Bio_SteelIngot"
+    ],
+    "ITEMS:cheesecrafttransformers:bio_steel_hoe_repair_items": [
+      "~CUSTOM:Bio_SteelIngot"
+    ],
+    "ITEMS:cheesecrafttransformers:bio_steel_armor_repair_items": [
+      "~CUSTOM:Bio_SteelIngot"
+    ],
+    "ITEMS:c:bootbefly": [
+      "CUSTOM:TransformiumArmor.boots"
+    ],
+    "ITEMS:cheesecrafttransformers:magicium_pickaxe_repair_items": [
+      "~CUSTOM:Magicium"
+    ],
+    "ITEMS:cheesecrafttransformers:magicium_axe_repair_items": [
+      "~CUSTOM:Magicium"
+    ],
+    "ITEMS:cheesecrafttransformers:magicium_sword_repair_items": [
+      "~CUSTOM:Magicium"
+    ],
+    "ITEMS:cheesecrafttransformers:magicium_shovel_repair_items": [
+      "~CUSTOM:Magicium"
+    ],
+    "ITEMS:cheesecrafttransformers:magicium_hoe_repair_items": [
+      "~CUSTOM:Magicium"
+    ],
+    "ITEMS:cheesecrafttransformers:magicium_armor_repair_items": [
+      "~CUSTOM:Magicium"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item_group.cheesecrafttransformers.cheese_craft_transformers": "Cheese Craft:Transformers",
+      "item.cheesecrafttransformers.cthulueye.description_0": "The Eye of Cthulu is a legendary offhand item and it is also  BİG",
+      "item.cheesecrafttransformers.cthulueye": "Cthulu\u0027s Eye",
+      "item.cheesecrafttransformers.transformium_dust": "Transformium",
+      "item.cheesecrafttransformers.transformium_block": "Block of Transformium",
+      "item.cheesecrafttransformers.transformium_pickaxe": "Transformium Pickaxe",
+      "item.cheesecrafttransformers.transformium_axe": "Transformium Axe",
+      "item.cheesecrafttransformers.transformium_sword": "Transformium Sword",
+      "item.cheesecrafttransformers.transformium_shovel": "Transformium Shovel",
+      "item.cheesecrafttransformers.transformium_hoe": "Transformium Hoe",
+      "item.cheesecrafttransformers.transformium_armor_helmet": "Transformium Helmet",
+      "item.cheesecrafttransformers.transformium_armor_chestplate": "Transformium Chestplate",
+      "item.cheesecrafttransformers.transformium_armor_leggings": "Transformium Leggings",
+      "item.cheesecrafttransformers.transformium_armor_boots": "Transformium Boots",
+      "item.cheesecrafttransformers.bio_steel_ingot": "Bio Steel",
+      "item.cheesecrafttransformers.bio_steel_block": "Block of Bio Steel",
+      "item.cheesecrafttransformers.bio_steel_pickaxe": "Bio Steel Pickaxe",
+      "item.cheesecrafttransformers.bio_steel_axe": "Bio Steel Axe",
+      "item.cheesecrafttransformers.bio_steel_sword": "Bio Steel Sword",
+      "item.cheesecrafttransformers.bio_steel_shovel": "Bio Steel Shovel",
+      "item.cheesecrafttransformers.bio_steel_hoe": "Bio Steel Hoe",
+      "item.cheesecrafttransformers.bio_steel_armor_chestplate": "Bio Steel Chestplate",
+      "item.cheesecrafttransformers.bio_steel_armor_leggings": "Bio Steel Leggings",
+      "item.cheesecrafttransformers.bio_steel_armor_helmet": "Bio Steel Helmet",
+      "item.cheesecrafttransformers.bio_steel_armor_boots": "Bio Steel Boots",
+      "item.cheesecrafttransformers.cucumbr": "Cucumber",
+      "item.cheesecrafttransformers.cucumber": "Cucumber Plant",
+      "item.cheesecrafttransformers.cucumberlandscucumbers_spawn_egg": "Cucumberland\u0027s Cucumbers Spawn Egg",
+      "entity.cheesecrafttransformers.cucumberlandscucumbers": "Cucumberland\u0027s Cucumbers",
+      "biome.cheesecrafttransformers.cucumberland_overworld_base": "Cucumberland Overworld Base",
+      "item.cheesecrafttransformers.bigcucumberboi_spawn_egg": "Cucumberland\u0027s Big Cucumbers Spawn Egg",
+      "entity.cheesecrafttransformers.bigcucumberboi": "Cucumberland\u0027s Big Cucumbers",
+      "item.cheesecrafttransformers.bumblebee_spawn_egg": "Bumblebee Spawn Egg",
+      "entity.cheesecrafttransformers.bumblebee": "Bumblebee",
+      "subtitles.sixseven": "a",
+      "subtitles.wherugoigo": "b",
+      "item.cheesecrafttransformers.cthulu_spawn_egg": "Cthulu Spawn Egg",
+      "entity.cheesecrafttransformers.cthulu": "Cthulu",
+      "item.cheesecrafttransformers.key_of_the_seas": "Key Of The Seas",
+      "item.cheesecrafttransformers.key_of_the_seas.description_0": "Used in the ocean(all vanilla types) to spawn [REDACTED]",
+      "item.cheesecrafttransformers.magicium": "Magicium",
+      "item.cheesecrafttransformers.magicium_block": "Block of Magicium",
+      "item.cheesecrafttransformers.magicium_pickaxe": "Magicium Pickaxe",
+      "item.cheesecrafttransformers.magicium_axe": "Magicium Axe",
+      "item.cheesecrafttransformers.magicium_sword": "Magicium Sword",
+      "item.cheesecrafttransformers.magicium_shovel": "Magicium Shovel",
+      "item.cheesecrafttransformers.magicium_hoe": "Magicium Hoe",
+      "item.cheesecrafttransformers.magicium_armor_chestplate": "Magicium Chestplate",
+      "item.cheesecrafttransformers.magicium_armor_helmet": "Magicium Helmet",
+      "item.cheesecrafttransformers.magicium_armor_boots": "Magicium Boots",
+      "item.cheesecrafttransformers.magicium_armor_leggings": "Magicium Leggings",
+      "item.cheesecrafttransformers.heart_of_magic": "Heart Of Magic"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/org/gsdistance/obx/cheesecrafttransformers/mixin/NoiseGeneratorSettingsMixin.java",
+      "src/main/java/org/gsdistance/obx/cheesecrafttransformers/init/CheesecrafttransformersModBiomes.java",
+      "src/main/resources/data/neoforge/data_maps/entity_type/monster_room_mobs.json",
+      "src/main/java/org/gsdistance/obx/cheesecrafttransformers/init/CheesecrafttransformersModBlocks.java",
+      "src/main/java/org/gsdistance/obx/cheesecrafttransformers/init/CheesecrafttransformersModItems.java",
+      "src/main/java/org/gsdistance/obx/cheesecrafttransformers/init/CheesecrafttransformersModEntityRenderers.java",
+      "src/main/java/org/gsdistance/obx/cheesecrafttransformers/init/CheesecrafttransformersModEntities.java",
+      "src/main/java/org/gsdistance/obx/cheesecrafttransformers/init/CheesecrafttransformersModTabs.java",
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/java/org/gsdistance/obx/cheesecrafttransformers/CheesecrafttransformersMod.java",
+      "src/main/java/org/gsdistance/obx/cheesecrafttransformers/init/CheesecrafttransformersModModels.java",
+      "src/main/java/org/gsdistance/obx/cheesecrafttransformers/network/CheesecrafttransformersModVariables.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/resources/assets/cheesecrafttransformers/sounds.json",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/org/gsdistance/obx/cheesecrafttransformers/init/CheesecrafttransformersModSounds.java",
+      "src/main/resources/cheesecrafttransformers.mixins.json"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "Materials",
+        "children": [
+          {
+            "name": "Transformium",
+            "children": []
+          },
+          {
+            "name": "Bio-Steel",
+            "children": []
+          },
+          {
+            "name": "Magicium",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Items",
+        "children": [
+          {
+            "name": "Normal",
+            "children": []
+          },
+          {
+            "name": "Blocks",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Machines",
+        "children": []
+      },
+      {
+        "name": "Entities",
+        "children": [
+          {
+            "name": "Transformers",
+            "children": []
+          },
+          {
+            "name": "Other",
+            "children": [
+              {
+                "name": "Cthulu",
+                "children": []
+              },
+              {
+                "name": "Cucumberlandscucumbers",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Creative Tabs",
+        "children": []
+      },
+      {
+        "name": "Events",
+        "children": []
+      },
+      {
+        "name": "recipes",
+        "children": []
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "cheesecrafttransformers",
+    "modName": "CheeseCraft:Transformers",
+    "version": "2",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.8",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "org.gsdistance.obx.cheesecrafttransformers"
+  },
+  "mcreatorVersion": 202600114619
+}

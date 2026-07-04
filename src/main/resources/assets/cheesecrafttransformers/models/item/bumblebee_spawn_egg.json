@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "cheesecrafttransformers:item/bumblebee_spawn_egg_generated"
+  }
+}

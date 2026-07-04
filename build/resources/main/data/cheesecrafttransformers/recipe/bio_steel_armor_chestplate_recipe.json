@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "a a",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "cheesecrafttransformers:bio_steel_ingot"
+  },
+  "result": {
+    "id": "cheesecrafttransformers:bio_steel_armor_chestplate",
+    "count": 1
+  }
+}

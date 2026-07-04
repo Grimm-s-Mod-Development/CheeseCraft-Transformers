@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "cheesecrafttransformers:item/transformium_shovel"
+  }
+}

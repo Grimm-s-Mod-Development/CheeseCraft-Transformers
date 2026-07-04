@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "cheesecrafttransformers:transformium_block"
+  ],
+  "result": {
+    "id": "cheesecrafttransformers:transformium_dust",
+    "count": 9
+  }
+}

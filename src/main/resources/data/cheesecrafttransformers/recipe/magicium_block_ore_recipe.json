@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "cheesecrafttransformers:magicium_block"
+  ],
+  "result": {
+    "id": "cheesecrafttransformers:magicium",
+    "count": 9
+  }
+}

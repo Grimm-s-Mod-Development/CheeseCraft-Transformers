@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "cheesecrafttransformers:bio_steel_block"
+  ],
+  "result": {
+    "id": "cheesecrafttransformers:bio_steel_ingot",
+    "count": 9
+  }
+}

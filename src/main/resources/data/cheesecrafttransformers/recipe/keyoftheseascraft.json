@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "c"
+  ],
+  "key": {
+    "a": "minecraft:cooked_beef",
+    "b": "minecraft:heart_of_the_sea",
+    "c": "minecraft:diamond_block"
+  },
+  "result": {
+    "id": "cheesecrafttransformers:key_of_the_seas",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/tinted_cross",
+  "textures": {
+    "cross": "cheesecrafttransformers:block/cucumplant",
+    "particle": "minecraft:block/beetroots_stage0"
+  },
+  "render_type": "cutout"
+}

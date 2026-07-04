@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "aaa",
+    " b ",
+    " b "
+  ],
+  "key": {
+    "a": "cheesecrafttransformers:transformium_dust",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "cheesecrafttransformers:transformium_pickaxe",
+    "count": 1
+  }
+}

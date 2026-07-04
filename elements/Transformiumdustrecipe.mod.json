@@ -1,0 +1,29 @@
+{
+  "_fv": 85,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Smithing",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "smithingInputStack": {
+      "value": "CUSTOM:HeartOfMagic"
+    },
+    "smithingInputAdditionStack": {
+      "value": "Items.TOTEM_OF_UNDYING"
+    },
+    "smithingInputTemplateStack": {
+      "value": "CUSTOM:Bio_SteelBlock"
+    },
+    "smithingReturnStack": {
+      "value": "CUSTOM:TransformiumDust"
+    },
+    "name": "transformiumdustrecipe",
+    "namespace": "mod"
+  }
+}

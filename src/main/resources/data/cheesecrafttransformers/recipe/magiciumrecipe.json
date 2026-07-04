@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "bdb",
+    "ebf"
+  ],
+  "key": {
+    "a": "minecraft:diamond_block",
+    "b": "minecraft:lapis_block",
+    "c": "minecraft:netherite_block",
+    "d": "minecraft:ender_pearl",
+    "e": "minecraft:emerald_block",
+    "f": "minecraft:gold_block"
+  },
+  "result": {
+    "id": "cheesecrafttransformers:magicium",
+    "count": 1
+  }
+}

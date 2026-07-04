@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "cheesecrafttransformers:bio_steel_block",
+  "base": "cheesecrafttransformers:heart_of_magic",
+  "addition": "minecraft:totem_of_undying",
+  "result": {
+    "id": "cheesecrafttransformers:transformium_dust"
+  }
+}

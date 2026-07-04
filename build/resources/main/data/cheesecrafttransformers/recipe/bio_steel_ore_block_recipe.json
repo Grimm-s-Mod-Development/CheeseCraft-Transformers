@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "cheesecrafttransformers:bio_steel_ingot"
+  },
+  "result": {
+    "id": "cheesecrafttransformers:bio_steel_block",
+    "count": 1
+  }
+}

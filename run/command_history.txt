@@ -1,0 +1,34 @@
+/give Dev cheesecrafttransformers:transformium_armor_boots
+/gamemode creative
+/tp 323 232 23424
+/time set night
+/time set day
+/gamemode creative
+/gamemode survival
+/tp 444 100 1121
+/tp 4443 100 2222
+/locate biome cheesecrafttransformers:cucumberland_overworld_base
+/tp @s 4539 -31 1949
+/gamemode spectator
+/tp 9888 28 2344
+/time set night
+/locate biome cheesecrafttransformers:cucumberland_overworld_base
+/tp @s 765 84 1423
+/time set night
+/locate biome cheesecrafttransformers:cucumberland_overworld_base
+/tp @s -1319 -56 922
+/gamemode spectator
+/locate biome cheesecrafttransformers:cucumberland_overworld_base
+/tp @s -5 -57 -68
+/gamemode spectator
+/locate biome cheesecrafttransformers:cucumberland_overworld_base
+/tp @s -537 195 -466
+/locate biome cheesecrafttransformers:cucumberland_overworld_base
+/tp @s -49 78 305
+/time set night
+/tick freeze
+/tick unfreeze
+/gamemode survival
+/gamemode creative
+/tick freeze
+/kill @e

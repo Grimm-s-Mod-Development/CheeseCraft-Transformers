@@ -1,0 +1,9 @@
+{
+  "parent": "cheesecrafttransformers:custom/model_1",
+  "textures": {
+    "1": "cheesecrafttransformers:block/texture",
+    "2": "cheesecrafttransformers:block/texture2",
+    "3": "cheesecrafttransformers:block/texture3",
+    "particle": "cheesecrafttransformers:item/cthulueye"
+  }
+}

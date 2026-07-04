@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "cheesecrafttransformers:transformium_armor_boots",
+    "cheesecrafttransformers:bio_steel_armor_boots",
+    "cheesecrafttransformers:magicium_armor_boots"
+  ]
+}

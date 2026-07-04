@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "cheesecrafttransformers:item/bio_steel_sword"
+  }
+}

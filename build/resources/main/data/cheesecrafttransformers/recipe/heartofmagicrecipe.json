@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "ded",
+    "cfa"
+  ],
+  "key": {
+    "a": "cheesecrafttransformers:bio_steel_block",
+    "b": "minecraft:diamond_block",
+    "c": "cheesecrafttransformers:magicium_block",
+    "d": "minecraft:lapis_block",
+    "e": "minecraft:nether_star",
+    "f": "minecraft:netherite_block"
+  },
+  "result": {
+    "id": "cheesecrafttransformers:heart_of_magic",
+    "count": 1
+  }
+}

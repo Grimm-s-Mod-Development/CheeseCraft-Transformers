@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "cheesecrafttransformers:transformium_armor_helmet",
+    "cheesecrafttransformers:bio_steel_armor_helmet",
+    "cheesecrafttransformers:magicium_armor_helmet"
+  ]
+}

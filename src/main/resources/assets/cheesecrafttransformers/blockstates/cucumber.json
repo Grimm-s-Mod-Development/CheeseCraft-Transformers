@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "cheesecrafttransformers:block/cucumber"
+    }
+  }
+}

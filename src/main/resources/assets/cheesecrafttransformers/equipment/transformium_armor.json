@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "cheesecrafttransformers:transformium_armor"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "cheesecrafttransformers:transformium_armor"
+      }
+    ]
+  }
+}

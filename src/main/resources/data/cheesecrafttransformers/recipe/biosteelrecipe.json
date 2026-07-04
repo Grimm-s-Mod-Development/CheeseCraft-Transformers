@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "def",
+    "ghi"
+  ],
+  "key": {
+    "a": "minecraft:iron_block",
+    "b": "minecraft:cooked_cod",
+    "c": "minecraft:cooked_salmon",
+    "d": "minecraft:cooked_mutton",
+    "e": "#c:ingots/steel",
+    "f": "minecraft:cooked_porkchop",
+    "g": "minecraft:cooked_rabbit",
+    "h": "minecraft:cooked_chicken",
+    "i": "minecraft:cooked_beef"
+  },
+  "result": {
+    "id": "cheesecrafttransformers:bio_steel_ingot",
+    "count": 1
+  }
+}
